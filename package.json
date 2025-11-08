@@ -1,0 +1,13 @@
+{
+  "name": "portfoliosss",
+  "version": "1.0.0",
+  "description": "<a href=\"url\"><img src=\"https://github.com/CaroBima/PortfolioArgentinaPrograma/blob/main/frontend/src/assets/img/logos/argprogosc.png\" align=\"left\" height=\"100\"></a>",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs"
+}
